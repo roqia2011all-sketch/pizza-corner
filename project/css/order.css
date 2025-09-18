@@ -1,0 +1,38 @@
+body {
+  background-color: blanchedalmond;
+}
+
+
+nav {
+  background-color: rgb(197, 167, 49);
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;     /* يوسّط العناصر عموديًا */
+  padding: 10px 0;
+}
+
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;             
+  padding: 0;
+  margin: 0;
+}
+
+
+a {
+  text-decoration: none;
+  color: black;           
+}
+
+
+ul li {
+  padding: 20px 20px;
+  font-weight: 700;
+  transition: border-bottom 0.3s;
+}
+
+ul li:hover {
+  border-bottom: 2px solid #e4b95b;
+}

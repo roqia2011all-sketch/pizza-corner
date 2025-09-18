@@ -1,0 +1,20 @@
+ul{
+list-style: none;
+display: flex;
+margin: right 100px ;
+margin-left: 100;
+}
+a{
+text-decoration: none;
+}
+ul li{
+    padding: 20px 20px;
+    font-weight: 700;
+    
+}
+ul li:hover  {
+    border-bottom: 2px solid #e4b95b;
+}
+nav{
+background-color: rgb(197, 167, 49);
+}

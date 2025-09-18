@@ -1,0 +1,47 @@
+body{
+ background-color: blanchedalmond;   
+
+}
+
+ul{
+list-style: none;
+display: flex;
+margin: right 100px ;
+margin-left: 100;
+}
+a{
+text-decoration: none;
+}
+ul li{
+    padding: 20px 20px;
+    font-weight: 700;
+    font-size: larger;
+}
+ul li:hover  {
+    border-bottom: 2px solid #e4b95b;
+}
+nav{
+background-color: rgb(197, 167, 49);
+height: 80px
+
+}
+#img{
+border-radius: 10px;
+height: 90%;
+width: 30%;
+margin-top: 2%;
+position: absolute\;
+}
+#text{
+    border-width: 2px;
+    border-style: hidden  ;
+    padding: 15px;
+    position: fixed ;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    top: 230px; ;
+    right: 89px; ;   
+}
+

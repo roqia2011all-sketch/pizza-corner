@@ -1,0 +1,110 @@
+h2{
+color:black  ;
+text-align: center;
+font-size: xx-large;
+margin-top: 0px;
+padding-top: 12px;
+padding-bottom: 5px;
+
+}
+
+
+
+nav ul{
+list-style: none;
+display: flex;
+
+justify-content: center;
+margin: 20px 0 0 0;
+font-size: larger;
+
+
+
+}
+
+a{
+text-decoration: none;
+}
+
+
+ul li{
+    padding: 20px 20px;
+    font-weight: 700;
+    
+   
+}
+
+ul li:hover  {
+    border-bottom: 2px solid #e4b95b; 
+   
+}
+
+#first{
+    background-color: rgb(197, 167, 49);
+    margin: 0px;
+   
+  
+}  
+body{
+    background-color: antiquewhite;
+    margin: 0%;
+    margin-top: 0px;
+   
+}
+section{
+  display: flex;
+  height:50%; 
+  width: 70%;
+  filter: brightness(60%); 
+  align-items: center ;          
+}
+p{
+    margin-left: 90px;
+    font-size: xxx-large;
+
+
+
+} 
+/* ✅ للأجهزة الصغيرة مثل الجوالات */
+@media (max-width: 600px) {
+  h2 {
+    font-size: large;
+    padding-top: 8px;
+    padding-bottom: 3px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    font-size: medium;
+  }
+
+  ul li {
+    padding: 10px;
+  }
+
+  section {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    padding: 15px;
+  }
+
+  p {
+    margin-left: 20px;
+    font-size: x-large;
+    text-align: center;
+  }
+}
+
+/* ✅ للأجهزة المتوسطة مثل التابلت */
+@media (max-width: 992px) {
+  section {
+    width: 90%;
+  }
+
+  p {
+    font-size: xx-large;
+    margin-left: 40px;
+  }
+}
